@@ -1,0 +1,15 @@
+Flask==2.3.3
+Werkzeug==2.3.7
+# tensorflow
+keras
+Pillow
+numpy
+google-generativeai
+mysql-connector-python
+Flask-Mail==0.9.1
+
+
+
+
+
+

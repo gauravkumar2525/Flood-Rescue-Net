@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Environment Variables
+.env
+.env.*
+config.py
+
+# Flask
+instance/
+.flaskenv
+
+# VS Code
+.vscode/
+.history/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Build Files
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model Checkpoints (optional)
+# Uncomment if you DON'T want to upload these large files
+
+# *.pt
+# *.pth
+# *.keras
+# *.h5
+# *.ckpt
+
+# Cache
+.cache/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temporary Files
+*.tmp
+*.temp
